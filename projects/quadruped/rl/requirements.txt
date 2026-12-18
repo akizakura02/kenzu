@@ -1,0 +1,11 @@
+mujoco>=3.2
+gymnasium>=1.0
+stable-baselines3>=2.3
+torch>=2.2
+numpy
+pandas
+matplotlib
+pillow
+# ONNX にも書き出すとき（なくても numpy 版は書き出せます）
+# onnx
+# onnxruntime

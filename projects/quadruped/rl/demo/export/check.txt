@@ -1,0 +1,6 @@
+方策: runs/demo_forward/model.zip（6,012,928 歩）
+観測 1050 個で比べた行動の差の最大: SB3 と numpy 1.79e-07
+                              SB3 と ONNX  3.58e-07
+numpy 版の 1 回の計算時間: 28 µs（この PC。ラズパイ 4 では数倍〜10 倍ほどの見込み。周期は 20 ms）
+PolicyController の観測と環境の観測の差の最大: 0.00e+00
+同じ指令の流れ（21 秒）を歩かせた前後の速度の平均: SB3 +0.162 m/s、PolicyController +0.162 m/s（転倒 SB3 なし・PolicyController なし）
